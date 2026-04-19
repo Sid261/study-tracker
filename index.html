@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>📚 Study Tracker</h1>
+<select id="subject">
+    <option value="LAW">LAW</option>
+    <option value="Audit">Audit</option>
+    <option value="SM">SM</option>
+    <option value="Other">Other</option>
+</select>
+    <input type="text" id="taskInput" placeholder="Enter topic...">
+    <button onclick="addTask()">Add</button>
+<h3 id="progressText">Progress: 0%</h3>
+<div class="progress-bar">
+    <div id="progressFill"></div>
+</div>
+<label>Filter:</label>
+<select id="filter" onchange="showTasks()">
+    <option value="All">All</option>
+    <option value="LAW">LAW</option>
+    <option value="Audit">Audit</option>
+    <option value="SM">SM</option>
+    <option value="Other">Other</option>
+</select>
+    <ul id="taskList"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>

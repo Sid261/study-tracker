@@ -1,0 +1,89 @@
+body {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+li {
+    margin-top: 10px;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin: 10px auto;
+    padding: 10px;
+    width: 250px;
+    background-color: #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+}
+
+li button {
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+.progress-bar {
+    width: 80%;
+    height: 20px;
+    background-color: #1e293b;
+    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background-color: #38bdf8;
+
+select {
+    padding: 8px;
+    margin: 10px;
+}
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    input {
+        width: 70%;
+    }
+
+    li {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    button {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .progress-bar {
+        width: 90%;
+    }
+}
+input, select {
+    padding: 10px;
+    margin: 5px;
+    width: 200px;
+}
